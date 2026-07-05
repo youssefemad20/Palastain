@@ -1,0 +1,767 @@
+body{
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+    width: 100%;
+    overflow-x: hidden;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    position: fixed;
+    width: 100%;
+    background-color: #ff6d6d;
+    top: 0;
+    border-radius: 0 0 10px 10px;
+    box-sizing: border-box;
+    padding: 0 40px;
+}
+.logo {
+    font-size: 24px;
+    margin: 0;
+    padding: 10px 0;
+}
+.logo h1{
+    font-size: 28px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 10px 0;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(246, 231, 231);
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    transition: 0.3s;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+nav a:hover{
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+#Home{
+    background-image:url(img/elqds.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+.hello_mesg{
+    text-align: center;
+    padding-top: 400px;
+    color: white;
+    margin-right: 100px;
+    margin-left: 100px;
+    border-radius: 10px;
+    background-color: #ff6d6d;
+    padding: 20px;
+    opacity: 0.8;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
+}
+.hello_mesg:hover{
+    transform: scale(1.05);
+    opacity: 1;
+}
+.hello_mesg h1{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.hello_mesg p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+#Martyrs{
+    background-image: url(img/palestine\ logo\ law\ opicty.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+.martyrs-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px;
+    margin-top: 20px;
+}
+#Martyrs .title{
+    text-align: center;
+    color: #ff6d6d;
+    font-size: 48px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+.note{
+    background-color:#ffe83794;
+    border-style: solid;
+    border-color: yellow;
+    border-width: 5px;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin: 10px 20px;
+    font-size: medium;
+    font-weight: bold;
+    width: calc(100% - 50px);
+    direction: rtl;
+    box-sizing: border-box;
+}
+.martyrs-female,
+.martyrs-kids,
+.martyrs-notfounded,
+.martyrs-civil-defense,
+.martyrs-female2,
+.martyrs-kids2,
+.martyrs,
+.martyrs2{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 300px;
+    border-radius: 38px;
+    box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: darken;
+}
+
+.martyrs-female:hover,
+.martyrs-kids:hover,
+.martyrs-notfounded:hover,
+.martyrs-civil-defense:hover,
+.martyrs-female2:hover,
+.martyrs-kids2:hover,
+.martyrs:hover,
+.martyrs2:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.7);
+}
+
+.martyrs h2,
+.martyrs-female h2,
+.martyrs-kids h2,
+.martyrs-notfounded h2,
+.martyrs-civil-defense h2,
+.martyrs-female2 h2,
+.martyrs-kids2 h2,
+.martyrs2 h2 {
+    margin: 0;
+    font-size: 24px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.martyrs h1,
+.martyrs-female h1,
+.martyrs-kids h1,
+.martyrs-notfounded h1,
+.martyrs-civil-defense h1,
+.martyrs-female2 h1,
+.martyrs-kids2 h1,
+.martyrs2 h1 {
+    margin: 10px 0;
+    font-size: 36px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.martyrs-female{
+    background-image: url(img/paletineing\ woman\ dead.jpg);
+}
+.martyrs-female2{
+    background-image: url(img/plasetining\ woman.jpeg);
+}
+.martyrs-kids{
+    background-image: url(img/kids\ dead.jpg);
+}
+.martyrs-kids2{
+    background-image: url(img/palaseting\ kids.webp)
+}
+.martyrs-notfounded{
+    background-image: url(img/palestine\ not\ founded.jpg);
+}
+.martyrs-civil-defense{
+    background-image: url(img/Eldphae.jpeg);
+}
+.martyrs2{
+    background-image: url(img/palestineing\ dead.jpeg);
+}
+.martyrs-notfounded{
+    background-image: url(img/notfouned.jpg);
+}
+.martyrs{
+    background-image: url(img/plastining\ dead.webp);
+}
+#Donate{
+    margin-top: 20px;
+}
+#Donate h1{
+    text-align: center;
+    margin-top: 5px;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: #ff6d6d;
+    margin-bottom: 20px;
+}
+.donate-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px;
+}
+
+.donate-way {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    height: 500px;
+    width: 400px;
+    margin: 20px;
+    padding: 20px;
+    border: 5px solid green;
+    transition: 0.3s;
+}
+
+.donate-way:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.7);
+}
+
+.donate-way h2 {
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: #128e04;
+    margin: 10px 0;
+}
+
+.donate-way p {
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: #000;
+    margin: 20px 0;
+
+}
+
+.donate-way button {
+    padding: 17px 40px;
+    border-radius: 50px;
+    cursor: pointer;
+    border: 0;
+    background-color: white;
+    box-shadow: rgb(0 0 0 / 5%) 0 0 50px, rgb(0 0 0 / 10%) 0 0 20px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-size: 15px;
+    transition: all 0.5s ease;
+    margin-top: auto;
+}
+
+.donate-way button:hover {
+    letter-spacing: 3px;
+    background-color: hsl(261deg 80% 48%);
+    color: white;
+    box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+.donate-way button:active {
+    transform: translateY(10px);
+    transition: 100ms;
+}
+
+.donate-way button a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.donate-way img {
+    display: block;
+    margin: 0 auto 20px;
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+#News{
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+#News h1{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: #ff6d6d;
+}
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+.news-item {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border: 2px solid green ;
+    transition: 0.5s;
+}
+.news-item:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.7);
+}
+.news-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin: 0 auto;
+    display: block;
+}
+
+.news-item img {
+    max-width: 100%;
+    max-height: 150px;
+    object-fit: contain;
+    margin: 0 auto;
+    display: block;
+
+}
+
+.news-item h2 {
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.news-item p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.news-item button {
+    padding: 10px 20px;
+    border: 0;
+    background-color: white;
+    box-shadow: rgb(0 0 0 / 5%) 0 0 50px, rgb(0 0 0 / 10%) 0 0 20px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-size: 15px;
+    transition: all 0.5s ease;
+    margin-top: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.news-item button:hover {
+    letter-spacing: 3px;
+    background-color: #ff6d6d;
+    color: white;
+    box-shadow: rgba(255, 109, 109, 0.5) 0px 7px 29px 0px;
+}
+
+.news-item button:active {
+    transform: translateY(10px);
+    transition: 100ms;
+}
+
+.news-item button a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+#boycott {
+    background-color: white;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+#boycott h2 {
+    text-align: center;
+    font-size: 32px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #ff6d6d;
+    color: white;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Media Queries */
+@media screen and (max-width: 768px) {
+    .news-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .news-item {
+        margin-bottom: 20px;
+    }
+
+    #News h1, #boycott h2 {
+        font-size: 28px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .news-item img {
+        height: 150px;
+    }
+
+    .news-item h2 {
+        font-size: 20px;
+    }
+
+    .news-item p {
+        font-size: 14px;
+    }
+
+    #News h1, #boycott h2 {
+        font-size: 24px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+table img {
+    width: 50px;
+    height: auto;
+    object-fit: contain;
+}
+
+@media screen and (max-width: 768px) {
+    table img {
+        width: 40px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    table img {
+        width: 30px;
+    }
+}
+.boycott-tool {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+.boycott-title-tool{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: #ff6d6d;
+}
+.boycott-tool h1 {
+    font-size: 28px;
+    color: #128e04;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.boycott-tool p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.boycott-tool button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    background-color: white;
+    box-shadow: rgb(0 0 0 / 5%) 0 0 50px, rgb(0 0 0 / 10%) 0 0 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.boycott-tool button:hover {
+    background-color: hsl(261deg 80% 48%);
+    box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+.boycott-tool button a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.boycott-tool button:hover a {
+    color: white;
+}
+
+#pray {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#pray h1 {
+    font-size: 40px;
+    color: #ff6d6d;
+    margin-bottom: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.duaa-box {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.duaa-text {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    font-family: 'Traditional Arabic', serif;
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nav-buttons button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: white;
+    box-shadow: rgb(0 0 0 / 5%) 0 0 50px, rgb(0 0 0 / 10%) 0 0 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    color: #333;
+}
+
+.nav-buttons button:hover {
+    background-color: hsl(261deg 80% 48%);
+    color: white;
+    box-shadow: rgb(93 24 220) 0px 7px 29px 0px;
+}
+
+@media screen and (max-width: 768px) {
+    .boycott-tool h1 {
+        font-size: 24px;
+    }
+
+    .duaa-text {
+        font-size: 20px;
+    }
+
+    .nav-buttons button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .boycott-tool {
+        padding: 20px;
+    }
+
+    .boycott-tool h1 {
+        font-size: 20px;
+    }
+
+    .duaa-text {
+        font-size: 18px;
+    }
+
+    .nav-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 1s ease;
+}
+.show-animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+@media screen and (max-width: 768px) {
+    .donate-way {
+        width: 90%;
+        height: auto;
+        min-height: 500px;
+        padding: 15px;
+    }
+
+    .donate-way button {
+        width: 100%;
+        margin: 10px auto;
+    }
+
+    .donate-container {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .donate-way {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .donate-way h2 {
+        font-size: 20px;
+    }
+
+    .donate-way p {
+        font-size: 14px;
+    }
+
+    .donate-way button {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+}
+
+.hamburger {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        padding: 0 20px;
+    }
+
+    nav {
+        display: none;
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #ff6d6d;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        border-radius: 0 0 10px 10px;
+        z-index: 1000;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+        cursor: pointer;
+        padding: 10px;
+        z-index: 1001;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: white;
+        margin: 6px 0;
+        transition: 0.3s;
+        border-radius: 3px;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+}
